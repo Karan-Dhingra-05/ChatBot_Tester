@@ -35,12 +35,12 @@ This project provides a full graphical interface (GUI) to evaluate RAG (Retrieva
     - Vector-Only RAG
     - Knowledge-Graph Enhanced RAG (optional)
 - Metrics used:
-- Exact Match
-- Contains Answer
-- BLEU Score
-- ROUGE-1 / ROUGE-2 / ROUGE-L
-- Semantic Similarity
-- BERTScore F1
+    - Exact Match
+    - Contains Answer
+    - BLEU Score
+    - ROUGE-1 / ROUGE-2 / ROUGE-L
+    - Semantic Similarity
+    - BERTScore F1
 
 5. GUI Interface (Tkinter)
 - Upload PDFs
