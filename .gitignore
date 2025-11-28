@@ -1,0 +1,77 @@
+# -------------------------------
+# Python
+# -------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+tester/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -------------------------------
+# OS-specific
+# -------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# -------------------------------
+# IDE & Editor
+# -------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------------
+# Project Specific: Large Auto-Generated Files
+# -------------------------------
+
+# Vectorstores (Chroma DB folders)
+vectorstores/
+vectorstores/*
+
+# Evaluation results
+evaluation_results/
+evaluation_results/*
+
+# PDF cache if any
+*.pdf.cache
+
+# Neo4j temporary files (if exporting/importing)
+neo4j/
+*.neo4j
+
+# -------------------------------
+# Ollama caches
+# -------------------------------
+~/.ollama/
+ollama/
+
+# -------------------------------
+# Logs
+# -------------------------------
+logs/
+*.log
+
+# -------------------------------
+# Build
+# -------------------------------
+dist/
+build/
+*.egg-info/
